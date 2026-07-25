@@ -1,0 +1,9 @@
+{
+  "dataset": "FACED",
+  "evaluation": "held-out subjects with a held-out-stimulus control",
+  "outcome": "negative",
+  "baseline_relation": "the primary held-out outcome did not reliably exceed the majority baseline",
+  "model_distributed": false,
+  "limitations": "This aggregate verdict applies only to the evaluated protocol.",
+  "data_rights": "Raw data, derived feature caches, and subject-linked rows are excluded."
+}

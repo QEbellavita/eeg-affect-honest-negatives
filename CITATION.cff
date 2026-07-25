@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "eeg-affect-honest-negatives: pre-registered negative results for subject-independent EEG affect prediction"
+type: dataset
+authors:
+  - family-names: Switzer
+    given-names: Belinda
+date-released: 2026-07-22
+license: MIT
+repository-code: "https://github.com/QEbellavita/eeg-affect-honest-negatives"
+keywords:
+  - eeg
+  - affective-computing
+  - negative-results
+  - pre-registration
+  - deap
+  - dreamer
+  - faced
+abstract: >-
+  A bounded scientific record of subject-independent EEG affect evaluations.
+  It publishes methodology, aggregate negative verdicts, limitations, and
+  data-rights guidance while excluding product implications and future
+  experiment choices.

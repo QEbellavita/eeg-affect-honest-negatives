@@ -1,0 +1,9 @@
+{
+  "dataset": "DREAMER",
+  "evaluation": "grouped cross-validation by subject",
+  "outcome": "negative",
+  "baseline_relation": "no reliable improvement over the majority baseline",
+  "model_distributed": false,
+  "limitations": "This aggregate verdict applies only to the evaluated protocol.",
+  "data_rights": "Raw data, derived feature caches, and subject-linked rows are excluded."
+}

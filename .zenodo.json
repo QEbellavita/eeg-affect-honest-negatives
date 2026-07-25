@@ -1,0 +1,18 @@
+{
+  "title": "eeg-affect-honest-negatives: pre-registered negative results for subject-independent EEG affect prediction",
+  "description": "A bounded scientific record of subject-independent EEG affect evaluations. It publishes methodology, aggregate negative verdicts, limitations, and data-rights guidance while excluding product implications and future experiment choices.",
+  "creators": [
+    { "name": "Switzer, Belinda" }
+  ],
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "eeg",
+    "affective-computing",
+    "negative-results",
+    "pre-registration",
+    "deap",
+    "dreamer",
+    "faced"
+  ]
+}
